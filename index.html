@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Form Approval Copilot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Local Prototype</p>
+        <h1>Web Form Approval Copilot</h1>
+        <p class="subtitle">A simple mock dashboard for reviewing approval requests.</p>
+      </div>
+    </header>
+
+    <section class="filter-bar" aria-label="Approval filters">
+      <button class="filter-button active" type="button" data-filter="all">All <span id="count-all" class="filter-count"></span></button>
+      <button class="filter-button" type="button" data-filter="safe">Likely Approve <span id="count-safe" class="filter-count"></span></button>
+      <button class="filter-button" type="button" data-filter="review">Review Queue <span id="count-review" class="filter-count"></span></button>
+      <button class="filter-button" type="button" data-filter="deny">Likely Deny <span id="count-deny" class="filter-count"></span></button>
+    </section>
+
+    <section class="selection-bar" aria-label="Batch approve actions">
+      <div class="selection-actions">
+        <button id="approveSelectedButton" class="primary-button" type="button">Approve Selected Safe Items</button>
+        <label id="selectAllWrap" class="select-all-control hidden" for="selectAllSafeCheckbox">
+          <input id="selectAllSafeCheckbox" type="checkbox">
+          <span>Select All Safe Items</span>
+        </label>
+        <div class="inline-view-actions">
+          <span class="control-label">Currency</span>
+          <button id="viewOriginalButton" class="view-button active" type="button">Original</button>
+          <button id="viewSingleCurrencyButton" class="view-button" type="button">Single Currency</button>
+          <label class="currency-select-wrap" for="currencySelect">
+            <span class="control-label">Target</span>
+            <select id="currencySelect">
+              <option value="USD">USD</option>
+              <option value="NTD">NTD</option>
+              <option value="JPY">JPY</option>
+              <option value="VND">VND</option>
+              <option value="MXN">MXN</option>
+              <option value="EUR">EUR</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <p id="selectionSummary" class="selection-summary"></p>
+    </section>
+
+    <section class="layout">
+      <div class="panel list-panel">
+        <div class="panel-header">
+          <h2>Approval Queue</h2>
+          <span id="itemCount" class="count"></span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><button class="sort-button" type="button" data-sort-key="selectable">Select <span id="sort-selectable" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="title">Title <span id="sort-title" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="workflowType">Workflow Type <span id="sort-workflowType" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="requester">Requester <span id="sort-requester" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="organization">Organization <span id="sort-organization" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="submittedDate">Received <span id="sort-submittedDate" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="ageDays">Age <span id="sort-ageDays" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="amount">Amount <span id="sort-amount" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="recommendedAction">Recommended <span id="sort-recommendedAction" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="confidence">Confidence <span id="sort-confidence" class="sort-indicator"></span></button></th>
+                <th><button class="sort-button" type="button" data-sort-key="status">Status <span id="sort-status" class="sort-indicator"></span></button></th>
+              </tr>
+            </thead>
+            <tbody id="approvalTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel audit-panel">
+      <div class="panel-header">
+        <h2>Audit Trail</h2>
+        <span class="count">Newest first</span>
+      </div>
+      <div id="auditTrailList" class="audit-list">
+        <p class="empty-note audit-empty">No audit entries yet.</p>
+      </div>
+    </section>
+
+    <section class="panel bpm-debug-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Read-Only BPM Debug Data</h2>
+          <p class="panel-subtitle">Temporary bridge view from BPM output to a dashboard-ready shape.</p>
+        </div>
+        <span id="bpmDebugMeta" class="count">No BPM snapshot loaded</span>
+      </div>
+      <div id="bpmDebugList" class="bpm-debug-list">
+        <p class="empty-note">Run the BPM connector first to generate a local debug snapshot.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="detailModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" data-close="modal"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 id="modalTitle">Request Details</h2>
+        <button id="closeModalButton" class="icon-button" type="button" aria-label="Close details">Close</button>
+      </div>
+      <div id="detailContent" class="modal-content">
+        <p class="empty-state">Select an approval item to view details.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+

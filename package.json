@@ -1,0 +1,12 @@
+{
+  "name": "webapproval-bpm-connector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small read-only BPM connector for queue inspection.",
+  "scripts": {
+    "bpm:queue": "node bpm-connector.js"
+  },
+  "dependencies": {
+    "playwright": "^1.54.0"
+  }
+}

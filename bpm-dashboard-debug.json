@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-03-13T22:18:10.741Z",
+  "source": "bpm",
+  "items": [
+    {
+      "id": "BPM-58711",
+      "title": "YFY Jupiter - General Expenses Claim / Payment Request Form 58711",
+      "workflowType": "YFY Jupiter - General Expenses Claim / Payment Request Form",
+      "requester": "Kelly Huang (黃麗玲)",
+      "applicant": "Kelly Huang (黃麗玲)",
+      "department": "YJP Corp: ESG",
+      "amount": 121437.72,
+      "currency": "NTD",
+      "submittedDate": "2026-03-13 13:56:25",
+      "holdDays": "0.5",
+      "currentApprover": "Gordon Huang",
+      "recommendedAction": "Approve",
+      "status": "Read Only",
+      "confidence": null,
+      "attachmentCount": 2,
+      "expenseLineItemCount": 1,
+      "externalRecipient": "",
+      "source": "bpm"
+    },
+    {
+      "id": "BPM-VISIBLE-1",
+      "title": "YFY Jupiter - General Expenses Claim / Payment Request Form 58693",
+      "workflowType": "YFY Jupiter - General Expenses Claim / Payment Request Form",
+      "requester": "Organization name/organization code",
+      "applicant": "Organization name/organization code",
+      "department": "",
+      "amount": null,
+      "currency": "",
+      "submittedDate": "2026-03-13 02:25:10",
+      "holdDays": "0.0",
+      "currentApprover": "Belle Chen",
+      "recommendedAction": "Approve",
+      "status": "Read Only",
+      "confidence": null,
+      "attachmentCount": 0,
+      "expenseLineItemCount": 0,
+      "externalRecipient": "",
+      "source": "bpm"
+    }
+  ],
+  "summaries": [
+    {
+      "visibleQueueIndex": 0,
+      "title": "YFY Jupiter - General Expenses Claim / Payment Request Form 58711",
+      "formNumber": "58711",
+      "workflowType": "YFY Jupiter - General Expenses Claim / Payment Request Form",
+      "applicant": "Kelly Huang (黃麗玲)",
+      "department": "YJP Corp: ESG",
+      "officeLocation": "Taipei",
+      "reimbursementOffice": "Taipei",
+      "reimbursementCurrency": "NTD",
+      "paymentCurrency": "NTD",
+      "externalRecipient": "",
+      "paymentTotals": {
+        "totalAmountPayment": {
+          "raw": "121437.72",
+          "display": "121,437.72"
+        },
+        "totalAmountUsd": {
+          "raw": "3817.35",
+          "display": "3,817.35"
+        },
+        "totalReimbursableAmountPayment": {
+          "raw": "121437.72",
+          "display": "121,437.72"
+        },
+        "totalCompanyCreditCardAmount": {
+          "raw": "0",
+          "display": "0"
+        }
+      },
+      "currentApprover": "Gordon Huang",
+      "queueSubmittedDate": "2026-03-13 13:56:25",
+      "holdDays": "0.5",
+      "attachmentCount": 2,
+      "expenseLineItemCount": 1,
+      "debugCounts": {
+        "totalTopLevelAttachments": 3
+      }
+    },
+    {
+      "visibleQueueIndex": 1,
+      "title": "YFY Jupiter - General Expenses Claim / Payment Request Form 58693",
+      "formNumber": "",
+      "workflowType": "YFY Jupiter - General Expenses Claim / Payment Request Form",
+      "applicant": "Organization name/organization code",
+      "department": "",
+      "officeLocation": "",
+      "reimbursementOffice": "",
+      "reimbursementCurrency": "",
+      "paymentCurrency": "",
+      "externalRecipient": "",
+      "paymentTotals": {
+        "totalAmountPayment": {
+          "raw": "",
+          "display": ""
+        },
+        "totalAmountUsd": {
+          "raw": "",
+          "display": ""
+        },
+        "totalReimbursableAmountPayment": {
+          "raw": "",
+          "display": ""
+        },
+        "totalCompanyCreditCardAmount": {
+          "raw": "",
+          "display": ""
+        }
+      },
+      "currentApprover": "Belle Chen",
+      "queueSubmittedDate": "2026-03-13 02:25:10",
+      "holdDays": "0.0",
+      "attachmentCount": 0,
+      "expenseLineItemCount": 0,
+      "debugCounts": {
+        "totalTopLevelAttachments": 0
+      }
+    }
+  ]
+}

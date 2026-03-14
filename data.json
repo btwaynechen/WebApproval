@@ -1,0 +1,299 @@
+[
+    {
+        "requestId":  "REQ-1001",
+        "title":  "Finance Team Laptop Replacement",
+        "workflowType":  "Purchase Request",
+        "requester":  "Maya Chen",
+        "organization":  "Northwind Holdings",
+        "department":  "Finance",
+        "amount":  46800,
+        "currency":  "NTD",
+        "submittedDate":  "2026-03-02",
+        "recommendedAction":  "Approve",
+        "confidence":  91,
+        "status":  "Pending",
+        "summary":  "A replacement laptop is requested for a finance analyst whose current device is out of warranty and no longer supports the monthly close workload.",
+        "riskFlags":  [
+                          "Budget owner approval still pending",
+                          "Device needed before quarter close"
+                      ],
+        "missingInformation":  [
+                                   "Final asset disposal confirmation"
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "laptop-quote.pdf",
+                                "type":  "Quote"
+                            },
+                            {
+                                "filename":  "asset-register.xlsx",
+                                "type":  "Spreadsheet"
+                            }
+                        ]
+    },
+    {
+        "requestId":  "REQ-1002",
+        "title":  "Regional Sales Flight Reimbursement",
+        "workflowType":  "Travel Expense",
+        "requester":  "Emma Walker",
+        "organization":  "Northwind Holdings",
+        "department":  "Sales",
+        "amount":  640,
+        "currency":  "USD",
+        "submittedDate":  "2026-03-03",
+        "recommendedAction":  "Review",
+        "confidence":  68,
+        "status":  "Pending",
+        "summary":  "The requester submitted a travel expense for a client meeting trip, but the hotel receipt and final itinerary do not fully match the stated policy exception.",
+        "riskFlags":  [
+                          "Policy exception on meal limit",
+                          "Receipt total differs from summary"
+                      ],
+        "missingInformation":  [
+                                   "Manager note for policy exception",
+                                   "Final hotel receipt copy"
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "flight-receipt.pdf",
+                                "type":  "Receipt"
+                            },
+                            {
+                                "filename":  "travel-summary.docx",
+                                "type":  "Document"
+                            }
+                        ]
+    },
+    {
+        "requestId":  "REQ-1003",
+        "title":  "Quarterly Vendor Payment for Cloud Hosting",
+        "workflowType":  "Vendor Payment",
+        "requester":  "Noah Kim",
+        "organization":  "Northwind Technology Services",
+        "department":  "IT",
+        "amount":  2725000,
+        "currency":  "JPY",
+        "submittedDate":  "2026-03-04",
+        "recommendedAction":  "Approve",
+        "confidence":  88,
+        "status":  "Pending",
+        "summary":  "This request covers the quarterly hosting payment for a current infrastructure vendor under an active agreement and approved budget line.",
+        "riskFlags":  [
+                          "Large recurring payment",
+                          "Invoice due this week"
+                      ],
+        "missingInformation":  [
+
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "vendor-invoice-q1.pdf",
+                                "type":  "Invoice"
+                            },
+                            {
+                                "filename":  "hosting-contract.pdf",
+                                "type":  "Contract"
+                            }
+                        ]
+    },
+    {
+        "requestId":  "REQ-1004",
+        "title":  "Master Services Agreement Review for New Agency",
+        "workflowType":  "Contract Review",
+        "requester":  "Daniel Brooks",
+        "organization":  "Northwind Creative Group",
+        "department":  "Marketing",
+        "amount":  25000,
+        "currency":  "USD",
+        "submittedDate":  "2026-03-04",
+        "recommendedAction":  "Review",
+        "confidence":  57,
+        "status":  "Pending",
+        "summary":  "A new agency contract is ready for legal review, but the data handling language and insurance requirements are not finalized.",
+        "riskFlags":  [
+                          "Unapproved data privacy wording",
+                          "Insurance language incomplete",
+                          "Multi-year commitment"
+                      ],
+        "missingInformation":  [
+                                   "Final redline version",
+                                   "Vendor insurance certificate"
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "msa-draft-v3.docx",
+                                "type":  "Contract Draft"
+                            },
+                            {
+                                "filename":  "legal-comments.pdf",
+                                "type":  "Review Notes"
+                            }
+                        ]
+    },
+    {
+        "requestId":  "REQ-1005",
+        "title":  "Warehouse Conveyor Upgrade",
+        "workflowType":  "Capex Request",
+        "requester":  "Olivia Ramirez",
+        "organization":  "Northwind Operations LLC",
+        "department":  "Operations",
+        "amount":  1350000,
+        "currency":  "MXN",
+        "submittedDate":  "2026-03-05",
+        "recommendedAction":  "Review",
+        "confidence":  73,
+        "status":  "Pending",
+        "summary":  "Operations is requesting a conveyor upgrade to reduce fulfillment delays, but the payback assumptions need one more finance review.",
+        "riskFlags":  [
+                          "Capex threshold exceeded",
+                          "Payback period assumption under review"
+                      ],
+        "missingInformation":  [
+                                   "Final ROI calculation",
+                                   "Facilities installation timeline"
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "capex-request-form.pdf",
+                                "type":  "Form"
+                            },
+                            {
+                                "filename":  "roi-model.xlsx",
+                                "type":  "Spreadsheet"
+                            }
+                        ]
+    },
+    {
+        "requestId":  "REQ-1006",
+        "title":  "Annual Audit Services Renewal",
+        "workflowType":  "Vendor Payment",
+        "requester":  "Sofia Patel",
+        "organization":  "Northwind Holdings",
+        "department":  "Finance",
+        "amount":  12500,
+        "currency":  "USD",
+        "submittedDate":  "2026-03-06",
+        "recommendedAction":  "Approve",
+        "confidence":  86,
+        "status":  "Pending",
+        "summary":  "This renewal covers annual external audit support from the current audit firm and aligns with the approved operating plan.",
+        "riskFlags":  [
+                          "Renewal pricing increased year over year"
+                      ],
+        "missingInformation":  [
+
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "audit-renewal-quote.pdf",
+                                "type":  "Quote"
+                            },
+                            {
+                                "filename":  "prior-year-sow.pdf",
+                                "type":  "Statement of Work"
+                            }
+                        ]
+    },
+    {
+        "requestId":  "REQ-1007",
+        "title":  "Executive Conference Hotel Expense",
+        "workflowType":  "Travel Expense",
+        "requester":  "Ava Thompson",
+        "organization":  "Northwind Executive Office",
+        "department":  "Executive Office",
+        "amount":  1580000,
+        "currency":  "VND",
+        "submittedDate":  "2026-03-07",
+        "recommendedAction":  "Review",
+        "confidence":  49,
+        "status":  "Pending",
+        "summary":  "A hotel reimbursement was submitted for an executive conference stay, but the receipt is incomplete and the business purpose note is short.",
+        "riskFlags":  [
+                          "Incomplete receipt image",
+                          "Conference approval email not attached"
+                      ],
+        "missingInformation":  [
+                                   "Full hotel folio",
+                                   "Business purpose detail"
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "hotel-receipt.jpg",
+                                "type":  "Receipt Image"
+                            },
+                            {
+                                "filename":  "expense-form.pdf",
+                                "type":  "Form"
+                            }
+                        ]
+    },
+    {
+        "requestId":  "REQ-1008",
+        "title":  "Prototype Equipment Purchase for Lab Team",
+        "workflowType":  "Purchase Request",
+        "requester":  "Liam Foster",
+        "organization":  "Northwind Product Labs GmbH",
+        "department":  "Product Engineering",
+        "amount":  5200,
+        "currency":  "EUR",
+        "submittedDate":  "2026-03-08",
+        "recommendedAction":  "Review",
+        "confidence":  76,
+        "status":  "Pending",
+        "summary":  "Engineering requested specialized prototype equipment from a European supplier, and the quote appears reasonable but import handling is not fully described.",
+        "riskFlags":  [
+                          "Foreign currency purchase",
+                          "Import fees may apply"
+                      ],
+        "missingInformation":  [
+                                   "Shipping duty estimate"
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "supplier-quote-eu.pdf",
+                                "type":  "Quote"
+                            },
+                            {
+                                "filename":  "equipment-specs.pdf",
+                                "type":  "Specification"
+                            }
+                        ]
+    },
+    {
+        "requestId":  "REQ-1009",
+        "title":  "Urgent CEO Gift Card Reimbursement",
+        "workflowType":  "Travel Expense",
+        "requester":  "Michael Lee",
+        "organization":  "Northwind Holdings",
+        "department":  "Operations",
+        "amount":  9800,
+        "currency":  "USD",
+        "submittedDate":  "2026-03-09",
+        "recommendedAction":  "Deny",
+        "confidence":  12,
+        "status":  "Pending",
+        "summary":  "The requester submitted an urgent reimbursement for gift cards described as client entertainment, but the receipt image is handwritten, the stated purpose is inconsistent, and the amount appears duplicated.",
+        "riskFlags":  [
+                          "Duplicate amount entered twice",
+                          "Handwritten receipt image only",
+                          "Gift card purchase outside normal policy",
+                          "Business purpose does not match expense type"
+                      ],
+        "missingInformation":  [
+                                   "Original store receipt",
+                                   "Manager approval note",
+                                   "Client attendee list"
+                               ],
+        "attachments":  [
+                            {
+                                "filename":  "gift-card-photo.jpg",
+                                "type":  "Receipt Image"
+                            },
+                            {
+                                "filename":  "expense-note.txt",
+                                "type":  "Text Note"
+                            }
+                        ]
+    }
+]
+
